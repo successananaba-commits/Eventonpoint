@@ -5,93 +5,61 @@
   <title>Eventonpoint</title>
   <link rel="stylesheet" href="style.css">
 
-  <!-- Smooth scroll -->
+  <!-- Smooth scroll for internal links -->
   <style>
     html {
       scroll-behavior: smooth;
     }
   </style>
 </head>
-<body>body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    margin: 0;
-    padding: 0;
-    background: #f5f5f5;
-}
+<body>
 
-header {
-    background: #0A1F44;
-    color: white;
-    padding: 40px 20px;
-}
+  <!-- Header / Hero -->
+  <header>
+    <img src="images/logo.png" alt="Eventonpoint Logo" class="logo">
+    <h1>🎉 Eventonpoint</h1>
+    <p>Your premium event planning solution</p>
+    <img src="images/hero.jpg" alt="Hero" class="hero">
 
-.logo {
-    max-width: 150px;
-    margin-bottom: 20px;
-}
+    <!-- Buttons linking to Lovable pages -->
+    <div class="buttons">
+      <a href="https://strike-design-magic.lovable.app/plan-with-planner" class="btn">Plan with a Planner</a>
+      <a href="https://strike-design-magic.lovable.app/plan-it-yourself" class="btn">Plan it Yourself</a>
+      <a href="https://strike-design-magic.lovable.app/#contact" class="btn">Contact</a>
+    </div>
+  </header>
 
-.hero {
-    max-width: 90%;
-    height: auto;
-    margin: 20px 0;
-    border-radius: 10px;
-}
+  <!-- Tiers Section -->
+  <section id="tiers" class="fade-in">
+    <h2>Our Tiers</h2>
+    <div class="tier">
+      <h3>Bronze</h3>
+      <p>Planner seniority, Vendor quality, Feature access</p>
+    </div>
+    <div class="tier">
+      <h3>Silver</h3>
+      <p>Planner seniority, Vendor quality, Feature access</p>
+    </div>
+    <div class="tier">
+      <h3>Gold</h3>
+      <p>Planner seniority, Vendor quality, Feature access</p>
+    </div>
+  </section>
 
-header .buttons {
-    margin-top: 20px;
-}
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="fade-in">
+    <h2>Portfolio</h2>
+    <div class="portfolio-grid">
+      <img src="images/portfolio1.jpg" alt="Event 1">
+      <img src="images/portfolio2.jpg" alt="Event 2">
+    </div>
+  </section>
 
-.btn {
-    display: inline-block;
-    background: #D4AF37;
-    color: #0A1F44;
-    padding: 10px 20px;
-    margin: 5px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-}
+  <!-- Footer / WhatsApp -->
+  <footer>
+    <a href="https://wa.me/07067668030" class="whatsapp">💬 Chat on WhatsApp</a>
+    <p>© 2026 Eventonpoint</p>
+  </footer>
 
-#tiers {
-    margin: 50px 20px;
-}
-
-.tier {
-    background: #2ECC71;
-    color: white;
-    padding: 20px;
-    margin: 10px auto;
-    max-width: 300px;
-    border-radius: 8px;
-}
-
-#portfolio {
-    margin: 50px 20px;
-}
-
-.portfolio-grid {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.portfolio-grid img {
-    max-width: 200px;
-    border-radius: 8px;
-}
-
-footer {
-    background: #333;
-    color: white;
-    padding: 20px;
-}
-
-.whatsapp {
-    display: inline-block;
-    margin-bottom: 10px;
-    color: #25D366;
-    font-weight: bold;
-    text-decoration: none;
-}
+</body>
+</html>
