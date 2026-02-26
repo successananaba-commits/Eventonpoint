@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:6
+    container_name: eventonpoint-db
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password
+      MONGO_INITDB_DATABASE: eventonpoint
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - eventonpoint
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: eventonpoint-api
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: mongodb://admin:password@mongodb:27017/eventonpoint
+      JWT_SECRET: ${JWT_SECRET}
+      PORT: 5000
+    depends_on:
+      - mongodb
+    networks:
+      - eventonpoint
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    container_name: eventonpoint-web
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: http://backend:5000/api
+    depends_on:
+      - backend
+    networks:
+      - eventonpoint
+
+volumes:
+  mongodb_data:
+
+networks:
+  eventonpoint:
+    driver: bridge

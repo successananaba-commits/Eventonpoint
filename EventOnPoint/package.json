@@ -1,0 +1,29 @@
+{
+  "name": "EventOnPoint",
+  "version": "1.0.0",
+  "description": "Comprehensive event management platform with role-based workflows",
+  "private": true,
+  "scripts": {
+    "backend:install": "cd backend && npm install",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:build": "cd backend && npm run build",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "mobile:install": "cd mobile && npm install",
+    "mobile:start": "cd mobile && npm start",
+    "install:all": "npm run backend:install && npm run frontend:install && npm run mobile:install",
+    "dev": "npm run backend:dev & npm run frontend:dev",
+    "test": "npm run backend:test && npm run frontend:test",
+    "lint": "npm run backend:lint && npm run frontend:lint"
+  },
+  "keywords": [
+    "event",
+    "management",
+    "platform",
+    "planning",
+    "booking"
+  ],
+  "author": "EventOnPoint Team",
+  "license": "Proprietary"
+}

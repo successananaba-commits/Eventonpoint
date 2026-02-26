@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply m-0 p-0 box-border;
+}
+
+html, body {
+  @apply w-full h-full;
+}
+
+body {
+  @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors;
+}
+
+button {
+  @apply rounded transition-all;
+}
+
+input, textarea, select {
+  @apply rounded border border-gray-300 dark:border-gray-600 px-3 py-2;
+  @apply dark:bg-gray-800 dark:text-white;
+}
